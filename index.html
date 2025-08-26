@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Frontend Mentor | Rock, Paper, Scissors</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <figure class="header__logo">
+          <img src="images/logo.svg" alt="logo" class="header__img" />
+        </figure>
+        <div class="header__score-box">
+          <p class="header__score">Score</p>
+          <h1 class="header__point">12</h1>
+        </div>
+      </header>
+      <main class="main">
+        <figure class="main__paper game-btn">
+          <img src="images/icon-paper.svg" alt="paper" class="main__img-paper" />
+        </figure>
+        <figure class="main__scissors game-btn">
+          <img src="images/icon-scissors.svg" alt="scissors" class="main__img-scissors" />
+        </figure>
+        <figure class="main__rock rock--grid game-btn">
+          <img src="images/icon-rock.svg" alt="rock" class="main__img-rock" />
+        </figure>
+      </main>
+
+      <main class="main--win hidden">
+        <div class="you-picked player--0">
+          <p class="you-picked__text">You Picked</p>
+          <figure class="main__paper">
+            <img src="images/icon-paper.svg" alt="icon paper" class="main__img-paper" />
+          </figure>
+        </div>
+
+        <div class="you-win">
+          <h1 class="you-win__text">You Win</h1>
+          <button class="you-win__btn">Play Again</button>
+        </div>
+
+        <div class="you-picked player--1">
+          <p class="you-picked__text">The House Picked</p>
+          <figure class="main__rock">
+            <img src="images/icon-rock.svg" alt="icon Rock" class="main__img-rock" />
+          </figure>
+        </div>
+      </main>
+
+      <div class="rule">
+        <p class="rule__text">Rules</p>
+      </div>
+    </div>
+
+    <div class="modal hidden">
+      <div class="modal__heading">
+        <p class="modal__text">Rules</p>
+        <img src="images/icon-close.svg" alt="close icon" class="modal__close" />
+      </div>
+      <figure class="modal__rule">
+        <img src="images/image-rules.svg" alt="rules" class="img-rule" />
+      </figure>
+    </div>
+
+    <div class="overlay hidden">&nbsp;</div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
