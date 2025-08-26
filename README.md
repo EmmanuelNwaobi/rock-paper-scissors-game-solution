@@ -26,23 +26,21 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Solution URL here](https://digitalbank-landingpage-challenge.vercel.app/)
-- Live Site URL: [Live site URL here](https://digitalbank-landingpage-challenge.vercel.app/)
+- Solution URL: [Solution URL here](https://rock-paper-scissors-game-solution-e.vercel.app/)
+- Live Site URL: [Live site URL here](https://rock-paper-scissors-game-solution-e.vercel.app/)
 
 ## My process
 
 ### Built with
 
-- Semantic HTML5 markup
-- CSS custom properties
 - Flexbox
 - CSS Grid
 - Desktop-first workflow
-- Sass
+- JavaScript
 
 ### What I learned
 
-Undertaking this project allowed me to critically advance my proficiency in CSS Grid and SCSS. The journey, especially in perfecting the responsive aspects of the landing page, presented valuable challenges that I diligently worked through. I am now keen to leverage this refined understanding and actively pursue further learning opportunities.
+I learned how to plan a project using flowcharts and pseudocode and apply game logic with event handling. I also practiced DOM manipulation and styling to make the game interactive and user-friendly.
 
 ```html
 <h1>
